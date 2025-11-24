@@ -1,0 +1,12 @@
+{
+  "heading": "Program 3",
+  "name": "gagan",
+  "age": 20,
+  "email": "gaganpasrija@gmail.com",
+  "isAdmin": false,
+  "hobbbies": [
+    "reading",
+    "traveling",
+    "coding"
+  ]
+}
